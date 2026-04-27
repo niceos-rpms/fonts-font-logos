@@ -1,0 +1,90 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:fonts-font-logos:fonts-font-logos:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/fonts-font-logos@1.0.1.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "652b1bdabfd2f34497f77f648413f3b179ade924f9cffedb656573e53fa768bb",
+  "metadata_format": 2,
+  "package_dir": "fonts-font-logos",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/fonts-font-logos.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "fonts-font-logos-1.0.1.3.tar.gz",
+        "gost12": "0cf89cf780ef13a7deb2504b6cdff89d2d179926cf7f6e5923d7041cdbb55b6b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "fonts-font-logos-1.0.1.3.tar.gz",
+        "remote_url": null,
+        "sha256": "c4ac21d10e9133989731a2b23c336feb657daac993e578d75c786f0c34df12ab",
+        "size": 230462,
+        "token": "fonts-font-logos-1.0.1.3.tar.gz",
+        "wanted": "fonts-font-logos-1.0.1.3.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.1.3-1",
+    "gost12": "b0cf67738123d25bd563d3d4d5df6ee59b28b1d646a63ae286b98bb2e0932944",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "fonts-font-logos",
+    "preprocessed_sha256": "62f62a340156972e7f72b3d8fe5ade294b75260f0d75c85af65add91a215b376",
+    "release": "1",
+    "sha256": "adcbd2f04391ba4a83a03573bd0d334d64879f67cb6f4902368db538089adf15",
+    "summary": "Icon font for Distributions and FOSS",
+    "url": "https://git.niceos.ru/Proxmox/fonts-font-logos",
+    "version": "1.0.1.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "git.niceos.ru"
+    ]
+  }
+}
